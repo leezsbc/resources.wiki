@@ -1,3 +1,3 @@
-Leez SBC
+Home
 * [[Leez P710]]
 * [[Leez P515]]
