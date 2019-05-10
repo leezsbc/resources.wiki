@@ -5,9 +5,5 @@
 * 提取码：3xad
 
 ## Debian 9
-* 链接：https://pan.baidu.com/s/1pmDCcQWQc5eqRzGPuRqzRg
-* 提取码：b1ph 
-
-## Buildroot
-* 链接：https://pan.baidu.com/s/1sJkYnxnyBFla9WMvSibYlQ
-* 提取码：p8td
+* 链接：https://pan.baidu.com/s/1ZBjPx28bOSLReY-yVpYumw 
+* 提取码：2vsp
