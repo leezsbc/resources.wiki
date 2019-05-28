@@ -4,7 +4,7 @@
 * 链接：https://github.com/leezsbc/resources/blob/master/%E6%A0%97%E5%AD%90%E6%9D%BFP710%E7%A1%AC%E4%BB%B6%E8%A7%84%E6%A0%BC%E4%B9%A6V1.1.pdf
 
 ## 入门教程
-*链接：https://github.com/leezsbc/resources/blob/master/Leez%20P710%E5%88%B7%E6%9C%BA%E6%96%87%E6%A1%A3.docx
+* 链接：https://github.com/leezsbc/resources/blob/master/Leez%20P710%E5%88%B7%E6%9C%BA%E6%96%87%E6%A1%A3.docx
 
 # 固件烧写
 
