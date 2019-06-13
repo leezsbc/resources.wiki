@@ -36,5 +36,5 @@ https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E
 * 提取码：rrs9 
 
 **DebianFS_Leez**
-* 链接：https://pan.baidu.com/s/1ZBjPx28bOSLReY-yVpYumw 
-* 提取码：2vsp
+* 链接：https://pan.baidu.com/s/1Op0hicaoMZgAmOlLXHnWTw 
+* 提取码：hhvr 
