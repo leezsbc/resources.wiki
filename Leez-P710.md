@@ -15,8 +15,8 @@ https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E
 # OS Images
 
 ## Android AOSP 9.0
-* 链接：https://pan.baidu.com/s/1P_RIT7hy-MfgnipDfPwCuw 
-* 提取码：3xad
+* 链接：https://pan.baidu.com/s/1gTyc84xxchffx04eQHg8tA 
+* 提取码：rrs9 
 
 ## Debian 9
 * 链接：https://pan.baidu.com/s/1ZBjPx28bOSLReY-yVpYumw 
