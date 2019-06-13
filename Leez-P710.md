@@ -6,11 +6,13 @@
 ## 入门教程
 * 链接：https://github.com/leezsbc/resources/blob/master/Leez%20P710%E5%88%B7%E6%9C%BA%E6%96%87%E6%A1%A3.docx
 
+
 # 固件烧写
 
 ## Leez P710二次开发指南
 * 链接：
 https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97%20-%20v1.0.pdf
+
 
 # 刷机工具
 
@@ -25,6 +27,7 @@ https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E
 ## SDDiskTool_v1.57_SD卡镜像烧录
 * 链接：https://pan.baidu.com/s/13XCiqUV_fp_MvpsNtNy3Uw 
 提取码：jmt1 
+
 
 # OS Images
 
