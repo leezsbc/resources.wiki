@@ -14,10 +14,10 @@ https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E
 
 # OS Images
 
-## Android AOSP 9.0
+## Android9.0_LZP_V003
 * 链接：https://pan.baidu.com/s/1gTyc84xxchffx04eQHg8tA 
 * 提取码：rrs9 
 
-## Debian 9
+## DebianFS_Leez
 * 链接：https://pan.baidu.com/s/1ZBjPx28bOSLReY-yVpYumw 
 * 提取码：2vsp
