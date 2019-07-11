@@ -20,15 +20,15 @@ https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E
 * 链接：https://pan.baidu.com/s/15pvlJSZF6jX2ZaKZnW5bcg 
 * 提取码：hjbc 
 
-**FactoryTool_v1.63_eMMC镜像烧录**
+**FactoryTool_v1.63_eMMC镜像刷写**
 * 链接：https://pan.baidu.com/s/1eWvCKhM1iIto86fMmmZ5XA 
 * 提取码：ir3z 
 
-**SDDiskTool_v1.57_SD卡镜像烧录（Windows环境）**
+**SDDiskTool_v1.57_SD卡镜像刷写（Windows环境）**
 * 链接：https://pan.baidu.com/s/13XCiqUV_fp_MvpsNtNy3Uw 
 * 提取码：jmt1 
 
-**SDDiskTool_v1.57_SD卡镜像烧录（Linux环境）**
+**SDDiskTool_v1.57_SD卡镜像刷写（Linux环境）**
 * 链接: https://pan.baidu.com/s/1wLlexYUMQGUFkW2zSWT1YA 
 * 提取码: mg3a
 
