@@ -92,6 +92,10 @@ https://github.com/leezsbc/resources/blob/master/Leez%20P710%E4%BA%8C%E6%AC%A1%E
 
 **15. 目前Leez P710支持哪些4G模组？**
 * Quectel：EM05
+* 注意事项：
+EM05有两种版本，一种是标准版本，默认是MBIM，主要是用在win10上。一种是ND版本，默认NDIS方式，可以用在win7和Android上
+EM05的MBIM是针对Windows平板开发的，产品定义也是给windows使用，linux上推荐使用qmi_wwan
+后缀_ND的固件，可以支持QMI/MBIM两种模式。如果固件是EM05CEFAR01A04M4G，就不行。要升级为EM05CEFAR01A04M4G_ND，并保证Usbnet mode 是QMI
 
 **16. 目前Leez P710支持哪些TF卡？**
 * Samsung 32G TF C10；Samsung 64G TF C10；Samsung 128G TF C10；SanDisk 32G TF C10；SanDisk 64G TF C10；SanDisk 128G TF C10
