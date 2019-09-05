@@ -120,3 +120,6 @@ EM05有两种版本，一种是标准版本，默认是MBIM，主要是用在win
 
 **16. 目前Leez P710支持哪些TF卡？**
 * Samsung 32G TF C10；Samsung 64G TF C10；Samsung 128G TF C10；SanDisk 32G TF C10；SanDisk 64G TF C10；SanDisk 128G TF C10
+
+**17. 为什么我无法使用4G？**
+* 首先确定您是否插入4G模块，并连接成功。目前Leez P710的4G连接均为自动，无论是Android还是Debian，请保证关机时将4G模块和Sim卡插好，再启动开发板电源，耐心等待4G连接运行，直到网络可以正常方位。提示：Debian环境4G连接脚本运行速度有可能需要多次尝试拨号，需要等待几分钟，如果仍然不能连接成功，请尝试重新启动设备。
