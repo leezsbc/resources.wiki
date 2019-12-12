@@ -1,4 +1,4 @@
 Leez SBC Wiki
 * [[Home]]
-* [[Leez P710]]
-* [[Leez P515]]
+* [[Leez P710（中）]]
+* [[Leez P710（EN）]]
