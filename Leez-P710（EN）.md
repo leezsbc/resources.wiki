@@ -2,13 +2,11 @@
 
 
 **Leez P710 Datesheet**
-* URL：https://pan.baidu.com/s/1Hxv-7EowJwjYwrcl5t6ZYg 
-* Password：vjqr 
+* URL：https://drive.google.com/file/d/144ly31e6xnNz0lIvWmaIZpaP-m2HYL7p/view?usp=sharing
 
 
 **Leez P710 Schematic Design**
-* URL: https://pan.baidu.com/s/1NPWbuI5csT4zftKUCnRs7g 
-* Password: rvrh 
+* URL: https://drive.google.com/file/d/1SWblq5oQiJTvLUiWCVftcRUYN7oW-e5H/view?usp=sharing
 
 **User Manual**
 * URL：https://pan.baidu.com/s/1FAfWWOBBGv7n6Z7lJFXbbA 
@@ -17,34 +15,27 @@
 ## Burning Tools
 
 **DriverAssitant_v4.5_Device driver**
-* URL：https://pan.baidu.com/s/15pvlJSZF6jX2ZaKZnW5bcg 
-* Password：hjbc 
+* URL：https://drive.google.com/drive/folders/1iLR_vsHGFcry_EQxEnQlgfgbgaUjZ6j3?usp=sharing
 
 **FactoryTool_v1.63_eMMC brush **
-* URL：https://pan.baidu.com/s/1eWvCKhM1iIto86fMmmZ5XA 
-* Password：ir3z 
+* URL：https://drive.google.com/drive/folders/1ZzNU-Je6bCo9CMDgAg2OMX1kH3d4Klk4?usp=sharing
 
 **SDDiskTool_v1.57_SD card brush （Windows）**
-* URL：https://pan.baidu.com/s/13XCiqUV_fp_MvpsNtNy3Uw 
-* Password：jmt1 
+* URL：https://drive.google.com/drive/folders/1A8ZcjEZ5CZRN3FpGnQaIXw3yJ7fo5ZdI?usp=sharing
 
 **SDDiskTool_v1.57_SD card brush（Linux）**
-* URL: https://pan.baidu.com/s/1wLlexYUMQGUFkW2zSWT1YA 
-* Password: mg3a
+* URL: https://drive.google.com/open?id=1h8nZ5632dqksZBV1287etZpo8U4AqJwq
 
 ## OS Images
 
 **Android9.0**
-* URL:https://pan.baidu.com/s/1H2TBPshJxApX0laiM8IOpA 
-* Password: xgra 
+* URL:https://drive.google.com/drive/folders/1r4qQLp7O_6BHDzJBk21-OaQ0baV-Qjbt?usp=sharing
 
 **Android7.1**
-* URL:https://pan.baidu.com/s/1DhtJgv9efifAQVR7TAwJgA 
-* Password: 1s89 
+* URL:https://drive.google.com/drive/folders/13paPO-sAVXH265a5NcrQo0EgTC6xxf-6?usp=sharing
 
 **DebianFS_Leez**
-* URL：https://pan.baidu.com/s/1DSzWPoO3x_eipz7nxIFgog 
-* Password：wnyn
+* URL：https://drive.google.com/drive/folders/11ETJOgnIqI5TBjP5tKuO4IPS-gpUK9J1?usp=sharing
 * Admin：root Password：leez
 
 
@@ -66,12 +57,10 @@
 ## Sample APP
 
 **USB-Camera Test**
-* URL: https://pan.baidu.com/s/1gSoMB4o0ZT0E7jdYd4j0NQ 
-* Password: 397i
+* URL: https://drive.google.com/drive/folders/1-4xr4LHKbt7n6g9P_rSnUpkEUEKU1Ghq?usp=sharing
 
 **Dual-Camera Test**
-* URL: https://pan.baidu.com/s/1nZBPnwpjHmns0R-9thVh7Q 
-* Password: yc1t
+* URL: https://drive.google.com/drive/folders/1ZiG2K711dlhjEbBTDfzsHJOAY2_4F9fS?usp=sharing
 
 
 ## Q&A
