@@ -9,8 +9,7 @@
 * URL: https://drive.google.com/file/d/1SWblq5oQiJTvLUiWCVftcRUYN7oW-e5H/view?usp=sharing
 
 **User Manual**
-* URL：https://pan.baidu.com/s/1FAfWWOBBGv7n6Z7lJFXbbA 
-* Password：p93n
+* https://drive.google.com/open?id=1E7TVdK4CzOu4Gf-6vP1t9VL53wxKp3_s
 
 ## Burning Tools
 
