@@ -2,7 +2,7 @@
 
 
 **Leez P710 Datesheet**
-* URL：https://drive.google.com/file/d/144ly31e6xnNz0lIvWmaIZpaP-m2HYL7p/view?usp=sharing
+* URL：https://drive.google.com/open?id=1acmepnGqdE-hwkIm9-fgDryVSvmtLMX-
 
 
 **Leez P710 Schematic Design**
