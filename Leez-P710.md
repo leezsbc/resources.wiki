@@ -46,7 +46,7 @@
 * 提取码：wnyn
 * 账户名：root 密码：leez
 
-## 云平台支持
+## 物联网云平台支持
 
 **Amazonaws**
 * 链接: https://devices.amazonaws.com/detail/a3G0h00000778LOEAY/Leez-P710
