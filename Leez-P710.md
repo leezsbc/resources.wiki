@@ -46,6 +46,13 @@
 * 提取码：wnyn
 * 账户名：root 密码：leez
 
+## 云平台支持
+
+**Amazonaws**
+* 链接: https://devices.amazonaws.com/detail/a3G0h00000778LOEAY/Leez-P710
+
+**Azure IoT**
+* 链接: https://catalog.azureiotsolutions.com/details?title=Leez-P710&source=null
 
 ## 开源代码
 
