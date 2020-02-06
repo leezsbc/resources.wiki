@@ -37,6 +37,13 @@
 * URL：https://drive.google.com/drive/folders/11ETJOgnIqI5TBjP5tKuO4IPS-gpUK9J1?usp=sharing
 * Admin：root Password：leez
 
+## IoT Cloud Platform
+
+**Amazon AWS**
+* URL: https://devices.amazonaws.com/detail/a3G0h00000778LOEAY/Leez-P710
+
+**Azure IoT**
+* URL: https://catalog.azureiotsolutions.com/details?title=Leez-P710&source=null
 
 ## Open Source
 
