@@ -1,8 +1,8 @@
 ## 产品概述
 
 **Leez P710硬件规格书（包括接口布局和尺寸）**
-* 链接：链接：https://pan.baidu.com/s/15TrNUsnW4Y9G7FtNqPtNLA 
-* 提取码：ivs7
+* 链接：https://pan.baidu.com/s/1eY0F9o-LpJ2tH79DkRX5tQ 
+* 提取码: q8t3 
 
 
 **Leez P710原理图**
