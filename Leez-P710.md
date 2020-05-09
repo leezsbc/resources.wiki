@@ -128,7 +128,7 @@
 **15. 目前Leez P710支持哪些4G模组？**
 * Quectel：EM05
 * 注意事项：
-EM05有两种版本，一种是标准版本，默认是MBIM，主要是用在win10上。一种是ND版本，默认NDIS方式，可以用在win7和Android上。EM05的MBIM是针对Windows平板开发的，产品定义也是给windows使用，Linux上推荐使用qmi_wwan后缀_ND的固件，可支持QMI/MBIM两种模式。如果固件是EM05CEFAR01A04M4G，要升级为EM05CEFAR01A04M4G_ND，并保证Usbnet mode 是QMI。
+EM05有两种版本，一种是标准版本，默认是MBIM，主要是用在win10上。一种是ND版本，默认NDIS方式，可以用在win7和Android上。Linux上推荐使用qmi_wwan后缀_ND的固件，可支持QMI/MBIM两种模式。如果固件是EM05CEFAR01A04M4G，要升级为EM05CEFAR01A04M4G_ND，并保证Usbnet mode 是QMI。
 
 **16. 目前Leez P710支持哪些TF卡？**
 * Samsung 32G TF C10；Samsung 64G TF C10；Samsung 128G TF C10；SanDisk 32G TF C10；SanDisk 64G TF C10；SanDisk 128G TF C10
@@ -136,3 +136,8 @@ EM05有两种版本，一种是标准版本，默认是MBIM，主要是用在win
 **17. 为什么我无法使用4G？**
 * 首先确定您是否插入4G模块，并连接成功。目前Leez P710的4G连接均为自动，无论是Android还是Debian，请保证关机时将4G模块和Sim卡插好，再启动开发板电源，耐心等待4G连接运行，直到网络可以正常方位。提示：Debian环境4G连接脚本运行速度有可能需要多次尝试拨号，需要等待几分钟，如果仍然不能连接成功，请尝试重新启动设备。
 
+**18. 设备通过USB typec 连接电脑后无法发现设备**
+* 请更换USB typec 线材尝试。
+
+**19. 刷机开始后提示失败**
+* 按住recovery键或测试点TP4007短接倒地，上电三秒钟后要快速放开按键或断开测试点。时间太长就会提示报错。
