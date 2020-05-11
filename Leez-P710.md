@@ -1,4 +1,4 @@
-## 产品概述
+## 产品概述 (leez P710后更名为PR70,板子本身原理图和Image无变化)
 
 **Leez P710硬件规格书（包括接口布局和尺寸）**
 * 链接：https://pan.baidu.com/s/1eY0F9o-LpJ2tH79DkRX5tQ 
