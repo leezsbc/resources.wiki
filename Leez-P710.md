@@ -5,10 +5,6 @@
 * 提取码: q8t3 
 
 
-**Leez P710原理图**
-* 链接: https://pan.baidu.com/s/1NPWbuI5csT4zftKUCnRs7g 
-* 提取码: rvrh 
-
 **新手入门必看**
 * 链接：https://pan.baidu.com/s/1FAfWWOBBGv7n6Z7lJFXbbA 
 * 提取码：p93n
