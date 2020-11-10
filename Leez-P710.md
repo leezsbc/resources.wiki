@@ -42,8 +42,8 @@
 * 提取码: 1s89 
 
 **DebianFS_Leez**
-* 链接：https://pan.baidu.com/s/1DSzWPoO3x_eipz7nxIFgog 
-* 提取码：wnyn
+* 链接：https://pan.baidu.com/s/1Z3g1wBhbuJqwtQ5cMdmF9w 
+* 提取码: ja59
 * 账户名：root 密码：leez
 
 ## 物联网云平台支持
